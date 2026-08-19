@@ -1,0 +1,91 @@
+[
+  {
+    "time": "2026-08-09T10:15:00Z",
+    "source": "auth_service",
+    "event": "login",
+    "user": "rahul.sharma",
+    "ip": "192.168.1.105",
+    "hostname": "workstation-01",
+    "action": "login",
+    "result": "failed",
+    "message": "Invalid credentials provided for user rahul.sharma"
+  },
+  {
+    "timestamp": "2026-08-09T10:16:30Z",
+    "source": "auth_service",
+    "event_type": "login",
+    "username": "rahul.sharma",
+    "source_ip": "192.168.1.105",
+    "hostname": "workstation-01",
+    "action": "login",
+    "status": "success",
+    "message": "User rahul.sharma authenticated successfully via MFA"
+  },
+  {
+    "timestamp": "2026-08-09T10:20:12Z",
+    "source": "active_directory",
+    "event_type": "account_creation",
+    "username": "admin_svc",
+    "source_ip": "10.0.4.12",
+    "hostname": "dc-primary",
+    "action": "create_user",
+    "status": "success",
+    "message": "Created new service account svc_backup_prod"
+  },
+  {
+    "timestamp": "2026-08-09T10:25:45Z",
+    "source": "file_server",
+    "event_type": "file_access",
+    "username": "priya.patel",
+    "source_ip": "192.168.1.188",
+    "hostname": "fileshare-02",
+    "action": "read",
+    "status": "success",
+    "message": "Accessed sensitive financial report /docs/finance_q2.pdf"
+  },
+  {
+    "timestamp": "2026-08-09T10:30:00Z",
+    "source": "firewall_gateway",
+    "event_type": "network_connection",
+    "username": "system",
+    "source_ip": "192.168.1.200",
+    "destination_ip": "198.51.100.45",
+    "hostname": "edge-fw-01",
+    "action": "allow",
+    "status": "success",
+    "message": "Outbound TLS connection on port 443"
+  },
+  {
+    "timestamp": "2026-08-09T10:35:10Z",
+    "source": "identity_manager",
+    "event_type": "privilege_change",
+    "username": "arun.kumar",
+    "source_ip": "10.0.2.15",
+    "hostname": "iam-server",
+    "action": "grant_role",
+    "status": "success",
+    "message": "Assigned Security Administrator role to user arun.kumar"
+  },
+  {
+    "timestamp": "2026-08-09T10:40:00Z",
+    "source": "auth_service",
+    "event_type": "password_change",
+    "username": "rahul.sharma",
+    "source_ip": "192.168.1.105",
+    "hostname": "workstation-01",
+    "action": "change_password",
+    "status": "success",
+    "message": "User rahul.sharma updated password successfully"
+  },
+  {
+    "timestamp": "2026-08-09T10:45:00Z",
+    "source": "auth_service",
+    "event_type": "logout",
+    "username": "rahul.sharma",
+    "source_ip": "192.168.1.105",
+    "hostname": "workstation-01",
+    "action": "logout",
+    "status": "success",
+    "message": "User rahul.sharma logged out of session"
+  }
+]

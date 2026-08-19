@@ -1,0 +1,84 @@
+{
+  "scenario_name": "APT-2026 Synthetic Multi-Stage Compromise Scenario",
+  "description": "Synthetic 5-stage attack sequence demonstrating brute force, privilege escalation, credential access, and exfiltration.",
+  "logs": [
+    {
+      "timestamp": "2026-08-12T00:00:00Z",
+      "source": "auth_service",
+      "event_type": "syslog",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "hostname": "DC-01",
+      "action": "login",
+      "status": "failure",
+      "message": "Failed password for admin from 203.0.113.50 port 54321"
+    },
+    {
+      "timestamp": "2026-08-12T00:01:00Z",
+      "source": "auth_service",
+      "event_type": "syslog",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "hostname": "DC-01",
+      "action": "login",
+      "status": "failure",
+      "message": "Failed password for admin from 203.0.113.50 port 54322"
+    },
+    {
+      "timestamp": "2026-08-12T00:02:00Z",
+      "source": "auth_service",
+      "event_type": "syslog",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "hostname": "DC-01",
+      "action": "login",
+      "status": "failure",
+      "message": "Failed password for admin from 203.0.113.50 port 54323"
+    },
+    {
+      "timestamp": "2026-08-12T00:05:00Z",
+      "source": "auth_service",
+      "event_type": "syslog",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "hostname": "DC-01",
+      "action": "login",
+      "status": "success",
+      "message": "Accepted password for admin from 203.0.113.50 port 54324"
+    },
+    {
+      "timestamp": "2026-08-12T00:07:00Z",
+      "source": "iam_service",
+      "event_type": "iam_audit",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "hostname": "DC-01",
+      "action": "grant_role",
+      "status": "success",
+      "message": "Assigned Domain Admins role to user administrator_svc"
+    },
+    {
+      "timestamp": "2026-08-12T00:10:00Z",
+      "source": "file_server",
+      "event_type": "file_audit",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "hostname": "FILE-SRV-01",
+      "action": "read",
+      "status": "success",
+      "message": "Read access on C:\\Secrets\\shadow_db.kdbx"
+    },
+    {
+      "timestamp": "2026-08-12T00:15:00Z",
+      "source": "firewall",
+      "event_type": "network_flow",
+      "username": "admin",
+      "source_ip": "203.0.113.50",
+      "destination_ip": "198.51.100.99",
+      "hostname": "DC-01",
+      "action": "connect",
+      "status": "success",
+      "message": "Outbound TLS connection to 198.51.100.99:443"
+    }
+  ]
+}

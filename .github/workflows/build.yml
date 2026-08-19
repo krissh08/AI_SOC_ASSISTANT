@@ -1,0 +1,51 @@
+name: Container Build & Deployment Smoke Test
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  docker-build-and-smoke-test:
+    name: Docker Container Build & Deployment Smoke Validation
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Backend Docker Image
+        run: |
+          docker build -t soc-backend:test ./backend
+
+      - name: Build Frontend Docker Image
+        run: |
+          docker build -t soc-frontend:test ./frontend
+
+      - name: Start Docker Compose Environment
+        run: |
+          docker compose up -d
+
+      - name: Set up Python for Smoke Test
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Smoke Test Dependencies
+        run: |
+          pip install httpx fastapi
+
+      - name: Execute Deployment Smoke Test
+        run: |
+          python scripts/smoke_test.py
+
+      - name: Stop Docker Compose Environment
+        if: always()
+        run: |
+          docker compose down -v

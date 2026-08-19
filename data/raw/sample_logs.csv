@@ -1,0 +1,8 @@
+timestamp,source,event_type,username,source_ip,destination_ip,hostname,action,status,message
+2026-08-09T09:00:15Z,syslog,login,vikram.singh,192.168.1.50,,workstation-05,login,failed,Authentication failed 3 times
+2026-08-09T09:01:22Z,syslog,login,vikram.singh,192.168.1.50,,workstation-05,login,success,Authentication successful
+2026-08-09T09:15:04Z,web_proxy,file_access,ananya.verma,192.168.1.72,,proxy-01,download,success,Downloaded archive internal_backup.zip
+2026-08-09T09:30:00Z,active_directory,account_creation,admin_root,10.0.1.5,,dc-01,create_user,success,Created account contractor_jdoe
+2026-08-09T09:45:11Z,firewall,network_connection,system,10.0.3.14,203.0.113.88,fw-core,connect,denied,Blocked inbound connection on port 22
+2026-08-09T10:00:05Z,iam_portal,privilege_change,security_admin,10.0.2.20,,iam-node,modify_group,success,Added user contractor_jdoe to Domain Admins
+2026-08-09T10:10:33Z,syslog,logout,vikram.singh,192.168.1.50,,workstation-05,logout,success,Session terminated normally
