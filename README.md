@@ -151,4 +151,5 @@ pytest
 
 ## License
 
-MIT License.
+All Rights Reserved.
+This project and its source code are proprietary. Unauthorized copying, modification, distribution, or commercial use is prohibited.
