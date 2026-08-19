@@ -33,27 +33,6 @@ Module 1 establishes the core application architecture, FastAPI backend service 
 
 ---
 
-## Planned Modules Roadmap
-
-1. **Project Foundation & Architecture** *(Completed)*
-2. **Security Log Ingestion**
-3. **Log Processing & Normalization**
-4. **Rule-Based Threat Detection**
-5. **Machine-Learning Anomaly Detection**
-6. **Security Event Correlation**
-7. **Incident Management**
-8. **LLM-Powered Security Analysis**
-9. **RAG-Based Cybersecurity Knowledge Retrieval**
-10. **Defensive Recommendations**
-11. **AI-Generated Incident Reports**
-12. **SOC Dashboard UI**
-13. **Authentication & Authorization**
-14. **Testing & Security Auditing**
-15. **Containerized Deployment**
-16. **Final System Integration**
-
----
-
 ## Architecture Overview
 
 ```text
